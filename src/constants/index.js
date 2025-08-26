@@ -133,7 +133,7 @@ const experiences = [
     company_name: "Solutory Tech Solutions",
     icon: solutory,
     iconBg: "#383E56",
-    date: "March 2025 - present",
+    date: "March 2025 - June 2025",
     points: [
       "Developing and maintaining web applications using MERN & CMS technologies.",
       "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
