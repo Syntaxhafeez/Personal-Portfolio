@@ -20,7 +20,7 @@ const useGsap = (elementRef, animation, delay = 0) => {
           delay,
           scrollTrigger: {
             trigger: elementRef.current,
-            start: "top 85%",
+            start: "top 95%",
             toggleActions: "play none none reverse",
           },
         }
@@ -72,12 +72,7 @@ const About = () => {
       </div>
 
       <p ref={paragraphRef} className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]">
-      I'm a skilled Software Developer with expertise in JavaScript and a strong command of frameworks like
-      React.js, Node.js, and Express.js. I specialize in building efficient, scalable, and user-friendly
-      web applications that solve real-world problems. With a passion for clean code and modern web technologies,
-      I stay up-to-date with industry trends and best practices. I have experience working on full-stack 
-      applications, optimizing performance, and ensuring seamless user experiences. As a quick learner and team 
-      player, I thrive in collaborative environments, where I contribute innovative solutions and enhance development workflows.
+     I'm a skilled Software Engineer with expertise in Full-Stack Development, Cloud, and modern frameworks like React.js, Node.js, and Express.js. I build scalable, secure, and user-friendly applications, with interests in AI/ML and Cybersecurity. Passionate about clean code and emerging technologies, I thrive in collaborative environments and deliver innovative solutions.
       </p>
 
       <div className="mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 justify-items-center gap-10">
