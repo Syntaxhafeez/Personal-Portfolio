@@ -22,18 +22,27 @@ import {
   figma,
   git,
   html,
+  docker,
   javascript,
   mongodb,
   nodejs,
   reactjs,
   redux,
   tailwind,
+  pgsql,
+  azure,
+  burpsuite,
+  jupyter,
+  nmap,
+  numpy,
+  vmware,
 
 } from '../assets'
 
 
 // Import Tekisky separately
 import solutory from "../assets/company/solutory.png";
+import byteschema from "../assets/company/byteschema-rounded-logo.png";
 
 
 export const navLinks = [
@@ -60,15 +69,15 @@ const services = [
     icon: web,
   },
   {
-    title: "Frontend Developer",
+    title: "Cloud Engineer",
     icon: mobile,
   },
   {
-    title: "Backend Developer",
+    title: "AI/ML Engineer",
     icon: backend,
   },
   {
-    title: "DevOps Engineer",
+    title: "Cybersecurity Engineer",
     icon: creator,
   },
 ];
@@ -118,10 +127,47 @@ const technologies = [
     name: "MySql",
     icon: mysql,
   },
+  {
+    name: "PgSql",
+    icon: pgsql,
+  },
 
   {
     name: "git",
     icon: git,
+  },
+
+  {
+    name: "docker",
+    icon: docker,
+  },
+
+
+
+
+  {
+    name: "vmware",
+    icon: vmware,
+  },
+  {
+    name: "numpy",
+    icon: numpy,
+  },
+  {
+    name: "nmap",
+    icon: nmap,
+  },
+  {
+    name: "jupyter",
+    icon: jupyter,
+  },
+  {
+    name: "azure",
+    icon: azure,
+  },
+  {
+    name: "burpsuite",
+    icon: burpsuite,
   },
  
 
@@ -129,16 +175,29 @@ const technologies = [
 
 const experiences = [
   {
+    title: "Software Developer",
+    company_name: "ByteSchema",
+    icon: byteschema,
+    iconBg: "#383E56",
+    date: "August 2025 - Present",
+    points: [
+      "Lead development of MERN stack applications, focusing on high scalability and robust security.",
+      "Partnering with teams across functions to deliver solutions that integrate cloud and AI technologies.",
+      "Managing deployments and upkeep through practical use of DevOps tools and workflows.",
+    ],
+  },
+
+  {
     title: "Full-Stack Developer Intern",
     company_name: "Solutory Tech Solutions",
     icon: solutory,
     iconBg: "#383E56",
     date: "March 2025 - June 2025",
     points: [
-      "Developing and maintaining web applications using MERN & CMS technologies.",
+      "Built responsive web applications using React.js and Node.js.",
       "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
       "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Collaborated with the team to troubleshoot issues and deliver reliable releases.",
     ],
   },
 ];

@@ -23,6 +23,14 @@ import reactjs from "./tech/reactjs.png";
 import redux from "./tech/redux.png";
 import tailwind from "./tech/tailwind.png";
 import threejs from "./tech/threejs.svg";
+import docker from "./tech/docker.png";
+import pgsql from "./tech/postgresql.png";
+import azure from "./tech/azure-icon.png";
+import burpsuite from "./tech/burpsuite-icon.png";
+import jupyter from "./tech/jupyter-icon.png";
+import nmap from "./tech/nmap-icon.png";
+import numpy from "./tech/numpy-icon.png";
+import vmware from "./tech/vmware-icon.png";
 import project1 from './project1.png';
 import project2 from './project2.png';
 import project3 from './project3.png';
@@ -56,5 +64,13 @@ export {
   redux,
   tailwind,
   threejs,
+  docker,
+  pgsql,
+  azure,
+  burpsuite,
+  jupyter,
+  nmap,
+  numpy,
+  vmware,
 
 };
