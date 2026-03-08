@@ -29,16 +29,16 @@ const ProjectCard = ({
       el,
       {
         opacity: 0,
-        y: 100, // Start off-screen
+        y: 60, // Start slightly below for faster reveal
       },
       {
         opacity: 1,
         y: 0,
         scrollTrigger: {
           trigger: el,
-          start: "top bottom",  // Trigger when the top of the element hits the bottom of the viewport
-          end: "top center",    // End when the top reaches the center of the viewport
-          scrub: true,          // Smoothly sync scroll and animation
+          start: "top 85%",  // Trigger when card enters about the lower 30% of viewport
+          end: "top 60%",    // Complete earlier for quicker visibility
+          scrub: false,         // Play immediately once triggered
           markers: false,       // Set to `true` to see debug markers
         },
       }
@@ -111,9 +111,9 @@ const Works = () => {
         stagger: 0.1, // Stagger delay of 0.3 seconds between each card
         scrollTrigger: {
           trigger: ".works-container",
-          start: "top bottom",  // Trigger when the top of the container reaches the bottom
-          end: "top center",
-          scrub: true,
+          start: "top 85%",  // Trigger earlier as section enters view
+          end: "top 60%",
+          scrub: false,
           markers: false, // Set to true to see debug markers
         },
       }
@@ -145,3 +145,4 @@ const Works = () => {
 };
 
 export default SectionWrapper(Works, "");
+

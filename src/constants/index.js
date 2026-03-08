@@ -12,9 +12,13 @@ import {
   project1,
   project2,
   project3,
+  siteBuilder,
+  scripPortal,
+  quantumAi,
   mysql,
   express,
   aws,
+  gcp,
   mui,
   
   gsap,
@@ -24,17 +28,20 @@ import {
   html,
   docker,
   javascript,
+  typescript,
   mongodb,
   nodejs,
+  nextjs,
   reactjs,
+  redis,
   redux,
   tailwind,
   pgsql,
+  prisma,
   azure,
   burpsuite,
   jupyter,
   nmap,
-  numpy,
   vmware,
 
 } from '../assets'
@@ -43,6 +50,8 @@ import {
 // Import Tekisky separately
 import solutory from "../assets/company/solutory.png";
 import byteschema from "../assets/company/byteschema-rounded-logo.png";
+import solution from "../assets/company/solution-logo.png";
+import naxio from "../assets/company/naxio-logo.png";
 
 
 export const navLinks = [
@@ -59,7 +68,7 @@ export const navLinks = [
   },
   {
     id: "contact",
-    title: "Contact",
+    title: "Hire Me",
   },
 ];
 
@@ -73,11 +82,11 @@ const services = [
     icon: mobile,
   },
   {
-    title: "AI/ML Engineer",
+    title: "Backend Engineer",
     icon: backend,
   },
   {
-    title: "Cybersecurity Engineer",
+    title: "DevOps Engineer",
     icon: creator,
   },
 ];
@@ -96,6 +105,10 @@ const technologies = [
     icon: javascript,
   },
   {
+    name: "TypeScript",
+    icon: typescript,
+  },
+  {
     name: "React JS",
     icon: reactjs,
   },
@@ -112,12 +125,20 @@ const technologies = [
     icon: nodejs,
   },
   {
+    name: "Next.js",
+    icon: nextjs,
+  },
+  {
     name: "Express Js",
     icon: express,
   },
   {
     name: "AWS",
     icon: aws,
+  },
+  {
+    name: "Google Cloud",
+    icon: gcp,
   },
   {
     name: "MongoDB",
@@ -130,6 +151,14 @@ const technologies = [
   {
     name: "PgSql",
     icon: pgsql,
+  },
+  {
+    name: "Prisma ORM",
+    icon: prisma,
+  },
+  {
+    name: "Redis",
+    icon: redis,
   },
 
   {
@@ -148,10 +177,6 @@ const technologies = [
   {
     name: "vmware",
     icon: vmware,
-  },
-  {
-    name: "numpy",
-    icon: numpy,
   },
   {
     name: "nmap",
@@ -175,35 +200,148 @@ const technologies = [
 
 const experiences = [
   {
-    title: "Software Developer",
-    company_name: "ByteSchema",
+    title: "Software Engineer ll",
+    company_name: "ByteSchema Pvt. Ltd.",
     icon: byteschema,
     iconBg: "#383E56",
-    date: "August 2025 - Present",
+    date: "Feb 2025 - Present",
+    locationAndType: "Pune, India - On-site",
     points: [
-      "Lead development of MERN stack applications, focusing on high scalability and robust security.",
-      "Partnering with teams across functions to deliver solutions that integrate cloud and AI technologies.",
-      "Managing deployments and upkeep through practical use of DevOps tools and workflows.",
+      "Led technical strategy for web, mobile, and software projects across 8+ engineers — architecting 3 production-grade SaaS platforms, establishing engineering standards (CI/CD, code reviews), and serving as the primary client-facing technical liaison.",
     ],
   },
 
   {
-    title: "Full-Stack Developer Intern",
+    title: "Software Engineer",
+    company_name: "ByteSchema Pvt. Ltd.",
+    icon: byteschema,
+    iconBg: "#383E56",
+    date: "Jun 2024 - Feb 2025",
+    locationAndType: "Pune, India - Remote",
+    points: [
+      "Built and maintained RESTful APIs and microservices (Node.js, Express.js) serving 10,000+ MAUs at 99.9% uptime, with optimized PostgreSQL data models cutting latency by 45%, and secure integrations including payment gateways, JWT, and OAuth 2.0.",
+    ],
+  },
+
+  // Solutin community
+  {
+    title: "Full Stack Engineer",
+    company_name: "Solution Community",
+    icon: solution,
+    iconBg: "#383E56",
+    date: "May 2024 - Present",
+    locationAndType: "Florida, USA - Remote",
+    points: [
+      "Built a funding collection platform with real-time Chart.js dashboards connected to live APIs, while owning end-to-end feature development and bug fixes across the company website in a fast-paced async environment.",
+    ],
+  },
+
+  {
+    title: "Full Stack Developer",
     company_name: "Solutory Tech Solutions",
     icon: solutory,
     iconBg: "#383E56",
-    date: "March 2025 - June 2025",
+    date: "Nov 2023 - Apr 2024",
+    locationAndType: "Bangalore, India - Remote",
     points: [
-      "Built responsive web applications using React.js and Node.js.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Collaborated with the team to troubleshoot issues and deliver reliable releases.",
+      "Delivered features across 2 parallel MERN-stack products, improving frontend performance by 35% and cutting API response times from 800ms to 200ms via indexing strategies.",
+    ],
+  },
+
+  {
+    title: "Full Stack Developer",
+    company_name: "Naxio Global",
+    icon: naxio,
+    iconBg: "#383E56",
+    date: "Jul 2022 - Oct 2023",
+    locationAndType: "KA, India - Hybrid",
+    points: [
+      "Built and shipped full-stack web applications (React.js, Node.js, MongoDB) across multiple domains, delivering well-documented REST APIs and consistently meeting sprint commitments alongside QA and design teams.",
     ],
   },
 ];
 
 
 const projects = [
+
+  {
+    name: "AI Website Builder",
+    description:
+      "SiteBuilder is an AI-powered website builder that generates responsive page sections from prompts, with a live preview workflow and reusable components for rapid website launches.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "nextjs",
+        color: "white-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "openai",
+        color: "green-text-gradient",
+      },
+    ],
+    image: siteBuilder,
+    source_code_link: "https://github.com/Syntaxhafeez/site-builder",
+  },
+
+  {
+    name: "Scrip Portal",
+    description:
+      "Scrip Portal is a duty credit scrip management platform for tracking applications, approvals, and transfers, with secure role-based access and streamlined document handling.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "express",
+        color: "white-text-gradient",
+      },
+      {
+        name: "node",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "postgresql",
+        color: "green-text-gradient",
+      },
+    ],
+    image: scripPortal,
+    source_code_link: "https://github.com/Syntaxhafeez/duty-credit-scrip-trading",
+  },
+
+  {
+    name: "Quntum AI",
+    description:
+      "Quntum AI is an AI assistant platform with conversational workflows, context-aware responses, and modular integrations designed for productivity and knowledge tasks.",
+    tags: [
+      {
+        name: "nextjs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "typescript",
+        color: "white-text-gradient",
+      },
+      {
+        name: "prisma",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "postgresql",
+        color: "green-text-gradient",
+      },
+    ],
+    image: quantumAi,
+    source_code_link: "https://github.com/Syntaxhafeez/Quantum-AI",
+  },
+
   {
     name: "MERN Auth System",
     description:

@@ -72,7 +72,7 @@ const About = () => {
       </div>
 
       <p ref={paragraphRef} className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]">
-     I'm a skilled Software Engineer with expertise in Full-Stack Development, Cloud, and modern frameworks like React.js, Node.js, and Express.js. I build scalable, secure, and user-friendly applications, with interests in AI/ML and Cybersecurity. Passionate about clean code and emerging technologies, I thrive in collaborative environments and deliver innovative solutions.
+     Full-Stack Engineer with 3+ years building production-grade web and mobile applications across React.js, Node.js, and PostgreSQL. I specialize in scalable system design, API architecture, and end-to-end product delivery — translating complex business requirements into clean, reliable software. Passionate about open source, engineering excellence, and shipping products that make a real impact.
       </p>
 
       <div className="mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 justify-items-center gap-10">
